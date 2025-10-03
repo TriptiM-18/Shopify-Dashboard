@@ -75,3 +75,7 @@ Enabling **data-driven decision-making** for business growth.
 
 ## 📂 Repository Contents  
 
+
+## 📷 Dashboard Preview  
+
+![Shopify Dashboard](SHOPIFY%20DASHBOARD.png)  
